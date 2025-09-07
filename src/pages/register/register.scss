@@ -1,252 +1,204 @@
-// .login{
-//     width: 100vw;
-//     height: 100vh;
-//     background-color: #f0f2f5;
-//     display: flex;
-//     align-items: center;
-//     justify-content: center;
-// }
-
-// // #3B5998
-// .loginWrapper{
-//     width: 70%;
-//     height: 70%;
-//     display: flex;
-// }
-
-// .loginLeft,.loginRight{
-//     flex: 1;
-//     display: flex;
-//     flex-direction: column;
-//     justify-content: center;
-// }
-
-// .loginLogo{
-//     font-size: 50px;
-//     font-weight: 800;
-//     color: #3B5998;
-//     margin-bottom: 10px;
-// }
-
-// .loginDesc{
-//     font-size: 24px;
-// }
-
-// .loginBox{
-//     height: 400px;
-//     padding: 20px; 
-//     background-color: white;
-//     border-radius: 10px;
-//     display: flex;
-//     flex-direction: column;
-//     justify-content: space-between;
-// }
-
-// .loginInput{
-//     height: 50px;
-//     border-radius: 10px;
-//     border: 1px solid gray;
-//     font-size:18px ;
-//     padding-left: 20px;
-// }
-
-// .loginButton:focus{
-//     outline: none;
-// }
-
-// .loginButton{
-//     height: 50px;
-//     border-radius: 10px;
-//     border: none;
-//     background-color: #3B5998;
-//     color: white;
-//     font-size: 20px;
-//     font-weight: 500;
-//     cursor: pointer;
-// }
-
-// .loginForgot{
-//     text-align: center;
-//     color: #3B5998;
-// }
-
-// .loginRegisterButton{
-//     width: 60%;
-//     align-self: center;
-//     height: 50px;
-//     border-radius: 10px;
-//     border: none;
-//     background-color: #42b72a;
-//     color: white;
-//     font-size: 20px;
-//     font-weight: 500;
-//     cursor: pointer;
-// }
-
-
-.login {
-    width: 100vw;
-    height: 100vh;
-    background-color: #f0f2f5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.Register {
+  width: 100vw;
+  height: 100vh;
+  background-color: #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.loginWrapper {
-    width: 70%;
-    height: 70%;
-    display: flex;
-    gap: 20px;
+.RegisterWrapper {
+  width: 70%;
+  height: 70%;
+  display: flex;
+  gap: 20px;
 }
 
-.loginLeft,
-.loginRight {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+.RegisterLeft,
+.RegisterRight {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.loginLogo {
-    font-size: 50px;
-    font-weight: 800;
-    color: #3B5998;
-    margin-bottom: 10px;
+.RegisterLogo {
+  font-size: 50px;
+  font-weight: 800;
+  color: #3b5998;
+  margin-bottom: 10px;
 }
 
-.loginDesc {
-    font-size: 24px;
+.RegisterDesc {
+  font-size: 24px;
 }
 
-.loginBox {
-    height: 300px;
-    padding: 20px;
-    background-color: white;
-    border-radius: 10px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+.RegisterBox {
+  height: 300px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.loginInput {
-    height: 50px;
-    border-radius: 10px;
-    border: 1px solid gray;
-    font-size: 18px;
-    padding-left: 20px;
+.RegisterInput {
+  height: 50px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  font-size: 18px;
+  padding-left: 20px;
+  box-sizing: border-box;
 }
 
-.loginButton {
-    height: 50px;
-    border-radius: 10px;
-    border: none;
-    background-color: #3B5998;
-    color: white;
-    font-size: 20px;
-    font-weight: 500;
-    cursor: pointer;
+.RegisterButton {
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: #3b5998;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
 }
 
-.loginButton:focus {
-    outline: none;
+.RegisterButton:hover {
+  background-color: #2e4a86;
 }
 
-.loginForgot {
-    text-align: center;
-    color: #3B5998;
-    margin: 10px 0;
+.RegisterButton:focus {
+  outline: none;
 }
 
-.loginRegisterButton {
-    width: 60%;
-    align-self: center;
-    height: 50px;
-    border-radius: 10px;
-    border: none;
-    background-color: #42b72a;
-    color: white;
-    font-size: 20px;
-    font-weight: 500;
-    cursor: pointer;
+.RegisterForgot {
+  text-align: center;
+  color: #3b5998;
+  margin: 10px 0;
+}
+
+.RegisterRegisterButton {
+  width: 60%;
+  align-self: center;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: #42b72a;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.RegisterRegisterButton:hover {
+  background-color: #36a420;
 }
 
 /* ================== RESPONSIVE ================== */
 
 /* Tablet */
 @media screen and (max-width: 1024px) {
-    .loginWrapper {
-        width: 85%;
-        height: 80%;
-    }
+  .RegisterWrapper {
+    width: 85%;
+    height: 80%;
+  }
 
-    .loginLogo {
-        font-size: 40px;
-    }
+  .RegisterLogo {
+    font-size: 40px;
+  }
 
-    .loginDesc {
-        font-size: 20px;
-    }
+  .RegisterDesc {
+    font-size: 20px;
+  }
 
-    .loginBox {
-        height: 280px;
-        padding: 15px;
-    }
+  .RegisterBox {
+    height: 280px;
+    padding: 15px;
+  }
 
-    .loginInput {
-        height: 45px;
-        font-size: 16px;
-    }
+  .RegisterInput {
+    height: 45px;
+    font-size: 16px;
+  }
 
-    .loginButton,
-    .loginRegisterButton {
-        height: 45px;
-        font-size: 18px;
-    }
+  .RegisterButton,
+  .RegisterRegisterButton {
+    height: 45px;
+    font-size: 18px;
+  }
 }
 
 /* Mobile */
 @media screen and (max-width: 768px) {
-    .loginWrapper {
-        width: 95%;
-        height: auto;
-        flex-direction: column;
-        gap: 20px;
-    }
+  .RegisterWrapper {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+    gap: 20px;
+  }
 
-    .loginLeft,
-    .loginRight {
-        width: 100%;
-        flex: unset;
-        align-items: center;
-        text-align: center;
-    }
+  .RegisterLeft,
+  .RegisterRight {
+    width: 100%;
+    flex: unset;
+    align-items: center;
+    text-align: center;
+  }
 
-    .loginLogo {
-        font-size: 36px;
-    }
+  .RegisterLogo {
+    font-size: 36px;
+  }
 
-    .loginDesc {
-        font-size: 18px;
-    }
+  .RegisterDesc {
+    font-size: 18px;
+  }
 
-    .loginBox {
-        width: 70%;
-        height: auto;
-        padding: 15px;
-    }
+  .RegisterBox {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    padding: 15px;
+  }
 
-    .loginInput {
-        width: 95%;
-        height: 45px;
-        font-size: 16px;
-        margin-bottom: 10px;
-    }
+  .RegisterInput {
+    width: 100%;
+    height: 45px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
 
-    .loginButton,
-    .loginRegisterButton {
-        width: 100%;
-        height: 45px;
-        font-size: 18px;
-    }
+  .RegisterButton,
+  .RegisterRegisterButton {
+    width: 100%;
+    height: 45px;
+    font-size: 18px;
+  }
+}
+
+/* Small Phones */
+@media screen and (max-width: 480px) {
+  .RegisterLogo {
+    font-size: 28px;
+  }
+
+  .RegisterDesc {
+    font-size: 16px;
+  }
+
+  .RegisterBox {
+    padding: 10px;
+  }
+
+  .RegisterInput {
+    height: 40px;
+    font-size: 14px;
+  }
+
+  .RegisterButton,
+  .RegisterRegisterButton {
+    height: 40px;
+    font-size: 16px;
+  }
 }
